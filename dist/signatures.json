@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "2026.12.07.3",
+  "updated": "2026-12-07",
+  "publisher": "Mouse Antivirus",
+  "signatures": [
+    {
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "name": "EICAR-Test-File",
+      "severity": "High",
+      "description": "Официальный тестовый файл EICAR. Не является вредоносным; используется для проверки антивирусов."
+    }
+  ]
+}
